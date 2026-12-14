@@ -1,3 +1,10 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# Plain-text settings, kept here so a redeploy from this repository doesn't
+# remove them. GITHUB_CLIENT_SECRET is NOT here: it stays a Cloudflare secret
+# (Worker > Settings > Variables and secrets), which deploys don't touch.
+[vars]
+ALLOWED_DOMAINS = "kevinmenpara.com"
+GITHUB_CLIENT_ID = "Iv23liKyE2cHo3F7ZDMn"
